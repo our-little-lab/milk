@@ -7632,5 +7632,14 @@
     "timestamp": "2026-11-29T15:05:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mx2b8jxn_zzojj7",
+    "date": "2026/11/30",
+    "time": "05:47",
+    "timestamp": "2026-11-29T20:47:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
