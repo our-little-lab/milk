@@ -7659,5 +7659,14 @@
     "timestamp": "2026-11-30T05:45:31.301Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mx332p1l_hhtm3u",
+    "date": "2026/11/30",
+    "time": "18:46",
+    "timestamp": "2026-11-30T09:46:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
