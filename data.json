@@ -7675,5 +7675,14 @@
     "date": "2026/11/30",
     "content": "初めての離乳食",
     "transcribed": false
+  },
+  {
+    "type": "milk",
+    "id": "mx3bcwbz_k0cjcs",
+    "date": "2026/11/30",
+    "time": "22:38",
+    "timestamp": "2026-11-30T13:38:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
