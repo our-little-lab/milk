@@ -7723,15 +7723,6 @@
   },
   {
     "type": "milk",
-    "id": "mx4y1xq7_qdj65a",
-    "date": "2026/12/02",
-    "time": "02:01",
-    "timestamp": "2026-12-01T17:01:00.000Z",
-    "amount": 220,
-    "memo": ""
-  },
-  {
-    "type": "milk",
     "id": "mx4ygd8x_zm7y6j",
     "date": "2026/12/02",
     "time": "02:12",
