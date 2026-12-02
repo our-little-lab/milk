@@ -7765,5 +7765,12 @@
     "timestamp": "2026-12-02T12:40:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "memo",
+    "id": "memo_1796215270689_lvn4rb",
+    "date": "2026/12/02",
+    "content": "親指しゃぶりできるようになった",
+    "transcribed": false
   }
 ]
