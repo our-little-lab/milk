@@ -7747,5 +7747,14 @@
     "timestamp": "2026-12-02T04:34:00.000Z",
     "amount": 220,
     "memo": "米:小2"
+  },
+  {
+    "type": "milk",
+    "id": "mx5zaaik_q3zsqd",
+    "date": "2026/12/02",
+    "time": "17:56",
+    "timestamp": "2026-12-02T08:56:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
