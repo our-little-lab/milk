@@ -7808,5 +7808,14 @@
     "timestamp": "2026-12-03T11:57:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mx7wsp6d_v42vcq",
+    "date": "2026/12/04",
+    "time": "03:49",
+    "timestamp": "2026-12-03T18:49:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
