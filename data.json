@@ -7781,5 +7781,14 @@
     "timestamp": "2026-12-02T21:09:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mx6vepcu_rsxrne",
+    "date": "2026/12/03",
+    "time": "10:22",
+    "timestamp": "2026-12-03T01:22:00.000Z",
+    "amount": 220,
+    "memo": "米:小2"
   }
 ]
