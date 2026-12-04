@@ -1,6 +1,24 @@
 [
   {
     "type": "milk",
+    "id": "mx8g187n_wkw8cp",
+    "date": "2026/12/04",
+    "time": "12:48",
+    "timestamp": "2026-12-04T03:48:00.000Z",
+    "amount": 220,
+    "memo": "米:小3"
+  },
+  {
+    "type": "milk",
+    "id": "2026-12-03T23:42:15.718Z",
+    "date": "2026/12/04",
+    "time": "08:42",
+    "timestamp": "2026-12-03T23:42:15.718Z",
+    "amount": 220,
+    "memo": ""
+  },
+  {
+    "type": "milk",
     "id": "mx7wsp6d_v42vcq",
     "date": "2026/12/04",
     "time": "03:49",
@@ -70,23 +88,5 @@
     "timestamp": "2026-12-02T04:34:00.000Z",
     "amount": 220,
     "memo": "米:小2"
-  },
-  {
-    "type": "milk",
-    "id": "mx5dtfo1_v55mjw",
-    "date": "2026/12/02",
-    "time": "09:22",
-    "timestamp": "2026-12-02T00:22:00.000Z",
-    "amount": 220,
-    "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "mx4ygd8x_zm7y6j",
-    "date": "2026/12/02",
-    "time": "02:12",
-    "timestamp": "2026-12-01T17:12:00.000Z",
-    "amount": 220,
-    "memo": ""
   }
 ]
