@@ -7880,5 +7880,14 @@
     "timestamp": "2026-12-05T04:18:00.000Z",
     "amount": 200,
     "memo": "米:小3"
+  },
+  {
+    "type": "milk",
+    "id": "mxa610q4_zvknqk",
+    "date": "2026/12/05",
+    "time": "17:43",
+    "timestamp": "2026-12-05T08:43:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
