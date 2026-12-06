@@ -7967,5 +7967,14 @@
         "grams": 20
       }
     ]
+  },
+  {
+    "type": "milk",
+    "id": "mxburl0g_xc6id0",
+    "date": "2026/12/06",
+    "time": "22:03",
+    "timestamp": "2026-12-06T13:03:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
