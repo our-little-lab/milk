@@ -7907,5 +7907,14 @@
     "timestamp": "2026-12-05T22:22:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxbh8s4f_7odsgb",
+    "date": "2026/12/06",
+    "time": "12:30",
+    "timestamp": "2026-12-06T03:30:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
