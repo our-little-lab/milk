@@ -7746,7 +7746,13 @@
     "time": "13:34",
     "timestamp": "2026-12-02T04:34:00.000Z",
     "amount": 220,
-    "memo": "米:小2"
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 10
+      }
+    ]
   },
   {
     "type": "milk",
