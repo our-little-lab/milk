@@ -1,6 +1,15 @@
 [
   {
     "type": "milk",
+    "id": "mxburl0g_xc6id0",
+    "date": "2026/12/06",
+    "time": "22:03",
+    "timestamp": "2026-12-06T13:03:00.000Z",
+    "amount": 220,
+    "memo": ""
+  },
+  {
+    "type": "milk",
     "id": "mxbqd0qs_hjdkka",
     "date": "2026/12/06",
     "time": "16:36",
@@ -89,15 +98,6 @@
     "date": "2026/12/04",
     "time": "22:00",
     "timestamp": "2026-12-04T13:00:00.000Z",
-    "amount": 220,
-    "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "mx8qpnzu_el4n09",
-    "date": "2026/12/04",
-    "time": "17:47",
-    "timestamp": "2026-12-04T08:47:00.000Z",
     "amount": 220,
     "memo": ""
   }
