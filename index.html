@@ -309,8 +309,8 @@
         <div class="card">
             <h2>ミルク・離乳食の推移</h2>
             <div class="chart-mode-toggle">
-                <button id="mode-btn-session" class="mode-btn active" onclick="setChartMode('session')">回数ごと</button>
-                <button id="mode-btn-daily" class="mode-btn" onclick="setChartMode('daily')">1日の合計</button>
+                <button id="mode-btn-session" class="mode-btn" onclick="setChartMode('session')">回数ごと</button>
+                <button id="mode-btn-daily" class="mode-btn active" onclick="setChartMode('daily')">1日の合計</button>
             </div>
             <div class="chart-scroll-container" id="chart-scroll-container">
                 <div id="weekly-chart"></div>
@@ -613,7 +613,7 @@
     
     let lastRecordTime = null;
     let lastRecordAmount = null; // ← 追加：前回の授乳量
-    let chartMode = 'session'; // 'session'(回数ごと) or 'daily'(1日の合計：ミルク＋離乳食)
+    let chartMode = 'daily'; // 'session'(回数ごと) or 'daily'(1日の合計：ミルク＋離乳食)。デフォルトは1日の合計
 
     // パステル系カラーパレット
     const sessionPalette = ['#a8d8ea', '#ffb3ba', '#ffe4a3', '#b5e7c8', '#d4b3e0', '#ffcda3', '#a3e0d0', '#e0b3d4'];
