@@ -59,6 +59,20 @@
         .history-date { font-size: 0.75rem; color: #7f8c8d; }
         .history-amount { font-weight: bold; color: var(--primary-color); font-size: 1.1rem; }
         .history-actions button { background: none; border: none; margin-left: 10px; cursor: pointer; font-size: 1.1rem; }
+        /* 離乳食 */
+        .food-toggle-btn { width: 100%; padding: 12px; border-radius: 8px; border: 1px dashed #e67e22; background: #fff; color: #e67e22; font-size: 1rem; font-weight: bold; cursor: pointer; }
+        .food-add-row { display: flex; gap: 8px; margin-top: 10px; }
+        .food-add-row input { flex: 1; padding: 12px; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; }
+        .food-add-btn { padding: 12px 16px; border-radius: 8px; border: none; background: #e67e22; color: #fff; font-weight: bold; cursor: pointer; }
+        .food-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .food-chip { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border-color); background: #fdf6ee; font-size: 0.9rem; cursor: pointer; }
+        .food-item-row { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+        .food-item-name { flex: 1; font-weight: bold; }
+        .food-step-btn { width: 40px; height: 40px; border-radius: 8px; border: 1px solid var(--border-color); background: #fff; font-size: 1.1rem; cursor: pointer; }
+        .food-grams-input { width: 64px; padding: 10px 4px; text-align: center; border-radius: 8px; border: 1px solid var(--border-color); font-size: 1rem; }
+        .food-remove-btn { width: 40px; height: 40px; border-radius: 8px; border: none; background: #f2f2f2; cursor: pointer; }
+        .history-food { display: block; font-size: 0.85rem; color: #e67e22; margin-top: 2px; }
+        .food-first-badge { display: inline-block; margin-left: 4px; padding: 0 6px; border-radius: 999px; background: #e67e22; color: #fff; font-size: 0.7rem; font-weight: bold; vertical-align: 1px; }
         .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); justify-content: center; align-items: center; padding: 15px; z-index: 1000; }
         .modal-content { background: white; padding: 20px; border-radius: 16px; width: 100%; max-width: 400px; }
         .modal-buttons { display: flex; gap: 10px; margin-top: 15px; }
@@ -252,14 +266,25 @@
                     </div>
                 </div>
             </div>
-            <h2>ミルク記録</h2>
+            <h2>ミルク・離乳食記録</h2>
             <div class="form-group">
                 <label for="record-time">あげた日時（自動で現在時刻）</label>
                 <input type="datetime-local" id="record-time">
             </div>
             <div class="form-group">
-                <label for="record-amount">量 (ml)</label>
+                <label for="record-amount">ミルク量 (ml)</label>
                 <select id="record-amount"></select>
+            </div>
+            <div class="form-group">
+                <button type="button" id="food-toggle" class="food-toggle-btn" onclick="toggleFoodSection()">＋ 離乳食を追加</button>
+                <div id="food-section" style="display:none;">
+                    <div class="food-add-row">
+                        <input type="text" id="record-food-name-input" placeholder="食材名（例：にんじん）">
+                        <button type="button" class="food-add-btn" onclick="addFoodFromInput('record')">追加</button>
+                    </div>
+                    <div id="record-food-chips" class="food-chips"></div>
+                    <div id="record-food-items"></div>
+                </div>
             </div>
             <div class="form-group">
                 <label for="record-memo">メモ</label>
@@ -470,8 +495,17 @@
             <input type="datetime-local" id="edit-time">
         </div>
         <div class="form-group">
-            <label for="edit-amount">量 (ml)</label>
+            <label for="edit-amount">ミルク量 (ml)</label>
             <select id="edit-amount"></select>
+        </div>
+        <div class="form-group">
+            <label>離乳食</label>
+            <div class="food-add-row">
+                <input type="text" id="edit-food-name-input" placeholder="食材名（例：にんじん）">
+                <button type="button" class="food-add-btn" onclick="addFoodFromInput('edit')">追加</button>
+            </div>
+            <div id="edit-food-chips" class="food-chips"></div>
+            <div id="edit-food-items"></div>
         </div>
         <div class="form-group">
             <label for="edit-memo">メモ</label>
@@ -571,7 +605,7 @@
     // ==========================================================
     const GAS_URL = 'https://script.google.com/macros/s/AKfycbwE7zgC9r2-pRuIDQNbeSMHhKb3gHxtEZdmNZD6gcHMSCVo6kl4kSlnbhf_x_EWOPdI/exec';
     const WORKER_URL = 'https://ancient-fog-1b99milk-log-worker.tamago1yen.workers.dev'; // Part Bで控えたURL
-    const DATA_URL = 'https://raw.githubusercontent.com/y-ogata2409-del/milk/main/data.json';
+    const DATA_URL = 'https://raw.githubusercontent.com/our-little-lab/milk/main/data.json';
     
     let lastRecordTime = null;
     let lastRecordAmount = null; // ← 追加：前回の授乳量
@@ -582,8 +616,127 @@
     const timePalette = ['#b3bce0', '#ffb3ba', '#ffdba8', '#d9b8e0']; // 0時〜, 6時〜, 12時〜, 18時〜
     const timeLabels = ['0:00〜', '6:00〜', '12:00〜', '18:00〜'];
     let allRecords = [];
-    function isMilk(r) { return !r.type || r.type === 'milk'; }
+    // ミルクを含む記録（統計・グラフ・タイマーはこれだけを対象にする）
+    function isMilk(r) { return (!r.type || r.type === 'milk') && Number(r.amount) > 0; }
     function isMemo(r) { return r.type === 'memo'; }
+    function hasFood(r) { return Array.isArray(r.items) && r.items.length > 0; }
+
+    // ===== 離乳食 =====
+    // 記録フォームと編集モーダルで共用する食材エディタ（prefix: 'record' / 'edit'）
+    let recordFoodItems = [];
+    let editFoodItems = [];
+    function foodItemsOf(prefix) { return prefix === 'edit' ? editFoodItems : recordFoodItems; }
+    function escapeJsString(s) { return String(s).replace(/\\/g, '\\\\').replace(/'/g, "\\'"); }
+
+    // 過去の記録から食材マスタ（名前→回数・前回の量・最終使用時刻）を作る
+    function foodMasterList() {
+        const map = new Map();
+        allRecords.forEach(r => {
+            if (!hasFood(r)) return;
+            r.items.forEach(it => {
+                const cur = map.get(it.name) || { name: it.name, count: 0, lastGrams: it.grams, lastTime: '' };
+                cur.count++;
+                if (r.timestamp > cur.lastTime) { cur.lastTime = r.timestamp; cur.lastGrams = it.grams; }
+                map.set(it.name, cur);
+            });
+        });
+        return Array.from(map.values()).sort((a, b) => b.count - a.count || (a.lastTime < b.lastTime ? 1 : -1));
+    }
+
+    // 食材ごとに「初めてあげた記録の時刻」を返す（「初」バッジ用）
+    function firstFoodTimes() {
+        const map = new Map();
+        allRecords.forEach(r => {
+            if (!hasFood(r)) return;
+            r.items.forEach(it => {
+                if (!map.has(it.name) || r.timestamp < map.get(it.name)) map.set(it.name, r.timestamp);
+            });
+        });
+        return map;
+    }
+
+    function toggleFoodSection() {
+        const sec = document.getElementById('food-section');
+        const btn = document.getElementById('food-toggle');
+        const open = sec.style.display === 'none';
+        sec.style.display = open ? 'block' : 'none';
+        btn.innerText = open ? '離乳食を閉じる' : '＋ 離乳食を追加';
+        if (open) { renderFoodChips('record'); renderFoodItems('record'); }
+    }
+
+    function renderFoodChips(prefix) {
+        const box = document.getElementById(prefix + '-food-chips');
+        if (!box) return;
+        const added = new Set(foodItemsOf(prefix).map(it => it.name));
+        const chips = foodMasterList().filter(f => !added.has(f.name)).slice(0, 16);
+        box.innerHTML = chips.map(f =>
+            `<button type="button" class="food-chip" onclick="addFoodItem('${prefix}', '${escapeJsString(f.name)}')">${escapeHtml(f.name)}</button>`
+        ).join('');
+    }
+
+    function renderFoodItems(prefix) {
+        const box = document.getElementById(prefix + '-food-items');
+        if (!box) return;
+        const items = foodItemsOf(prefix);
+        box.innerHTML = items.map((it, i) => `
+            <div class="food-item-row">
+                <span class="food-item-name">${escapeHtml(it.name)}</span>
+                <button type="button" class="food-step-btn" onclick="stepFoodGrams('${prefix}', ${i}, -5)">−</button>
+                <input type="number" class="food-grams-input" value="${it.grams}" min="0" step="1" inputmode="numeric"
+                    onchange="setFoodGrams('${prefix}', ${i}, this.value)">
+                <span>g</span>
+                <button type="button" class="food-step-btn" onclick="stepFoodGrams('${prefix}', ${i}, 5)">＋</button>
+                <button type="button" class="food-remove-btn" onclick="removeFoodItem('${prefix}', ${i})">✕</button>
+            </div>`).join('');
+    }
+
+    function addFoodItem(prefix, name) {
+        const items = foodItemsOf(prefix);
+        if (items.some(it => it.name === name)) return;
+        const master = foodMasterList().find(f => f.name === name);
+        items.push({ name: name, grams: master ? master.lastGrams : 10 });
+        renderFoodItems(prefix);
+        renderFoodChips(prefix);
+    }
+
+    function addFoodFromInput(prefix) {
+        const input = document.getElementById(prefix + '-food-name-input');
+        const name = input.value.trim();
+        if (!name) return;
+        addFoodItem(prefix, name);
+        input.value = '';
+        input.focus();
+    }
+
+    function stepFoodGrams(prefix, idx, delta) {
+        const items = foodItemsOf(prefix);
+        items[idx].grams = Math.max(0, (Number(items[idx].grams) || 0) + delta);
+        renderFoodItems(prefix);
+    }
+    function setFoodGrams(prefix, idx, val) {
+        const items = foodItemsOf(prefix);
+        items[idx].grams = Math.max(0, parseInt(val) || 0);
+        renderFoodItems(prefix);
+    }
+    function removeFoodItem(prefix, idx) {
+        foodItemsOf(prefix).splice(idx, 1);
+        renderFoodItems(prefix);
+        renderFoodChips(prefix);
+    }
+
+    // 履歴表示用：離乳食の明細（初めての食材には「初」バッジ）
+    function foodDetailHtml(r, firstTimes) {
+        if (!hasFood(r)) return '';
+        const parts = r.items.map(it => {
+            const badge = firstTimes && firstTimes.get(it.name) === r.timestamp
+                ? '<span class="food-first-badge">初</span>' : '';
+            return `${escapeHtml(it.name)}${it.grams}g${badge}`;
+        });
+        return `<span class="history-food">🍚 ${parts.join('・')}</span>`;
+    }
+    function foodTotalGrams(r) {
+        return hasFood(r) ? r.items.reduce((s, it) => s + (Number(it.grams) || 0), 0) : 0;
+    }
     function escapeHtml(str) {
         const div = document.createElement('div');
         div.innerText = str;
@@ -597,6 +750,10 @@
     window.onload = function() {
         initAmountSelector();
         resetFormTime();
+        ['record', 'edit'].forEach(prefix => {
+            const input = document.getElementById(prefix + '-food-name-input');
+            if (input) input.addEventListener('keydown', e => { if (e.key === 'Enter') addFoodFromInput(prefix); });
+        });
         resetMemoDate(); // ← 追加
         fetchInitialData();
         loadHistoryData(); // ← 追加：ページ読み込み時に履歴・グラフも先読みしておく
@@ -645,6 +802,12 @@ document.addEventListener('visibilitychange', () => {
     function initAmountSelector() {
         const recordSelect = document.getElementById('record-amount');
         const modalSelect = document.getElementById('edit-amount');
+        [recordSelect, modalSelect].forEach(sel => {
+            const none = document.createElement('option');
+            none.value = 0;
+            none.innerText = 'なし';
+            sel.appendChild(none);
+        });
         for (let ml = 20; ml <= 240; ml += 10) {
             const opt1 = document.createElement('option');
             opt1.value = ml;
@@ -1147,11 +1310,19 @@ async function submitRecord() {
     const amountVal = document.getElementById('record-amount').value;
     if (!timeVal) return alert('日時を入力してください');
 
+    const amount = parseInt(amountVal) || 0;
+    const items = recordFoodItems.filter(it => Number(it.grams) > 0)
+        .map(it => ({ name: it.name, grams: Number(it.grams) }));
+    if (amount === 0 && items.length === 0) {
+        return alert('ミルク量か離乳食のどちらかを入れてください');
+    }
+
     const record = {
         timestamp: new Date(timeVal).toISOString(),
-        amount: parseInt(amountVal),
+        amount: amount,
         memo: memoVal
     };
+    if (items.length) record.items = items;
 
     // ← 追加：ボタンを無効化して連打を防ぐ
     const submitBtn = document.querySelector('#page-record .btn');
@@ -1168,16 +1339,24 @@ async function submitRecord() {
             renderHistory(); // 履歴タブが裏で開かれていても最新状態にしておく
         }
 
-        lastRecordTime = record.timestamp;
-        lastRecordAmount = record.amount;
-        document.getElementById('last-amount').innerText = `${lastRecordAmount}ml`;
-        holdFuelGauge(); // ← 追加：モーダルが閉じるまで、メーターは今の状態のまま待たせる
+        if (amount > 0) {
+            lastRecordTime = record.timestamp;
+            lastRecordAmount = record.amount;
+            document.getElementById('last-amount').innerText = `${lastRecordAmount}ml`;
+            holdFuelGauge(); // ← 追加：モーダルが閉じるまで、メーターは今の状態のまま待たせる
+        }
         updateElapsedTime();
         document.getElementById('record-memo').value = '';
+        recordFoodItems = [];
+        renderFoodItems('record');
+        renderFoodChips('record');
+        document.getElementById('food-section').style.display = 'none';
+        document.getElementById('food-toggle').innerText = '＋ 離乳食を追加';
         recordTimeManuallyChanged = false;
         recordAmountManuallyChanged = false; // ← 追加：次回入力のため、量もリセットして再計算対象に戻す
         resetFormTime();
-        showSuccessToast('登録しました！', playFuelRefill); // ← 変更：モーダルが閉じたあとに、空っぽから一気に満タンになる演出
+        // 離乳食だけの登録でもごほうび写真は出す（メーター演出はミルクのときだけ）
+        showSuccessToast('登録しました！', amount > 0 ? playFuelRefill : null);
 
         fetchInitialData();
     } catch (err) {
@@ -1229,10 +1408,11 @@ async function submitRecord() {
         }
 
         // 期間フィルター適用（dateフィールド基準。グラフ側と同じ判定にすることで表示のズレを防ぐ）
-        const filtered = allRecords.filter(r => isMilk(r) && allowedDateKeys.has(r.date));
+        // 一覧はミルク・離乳食の両方、統計はミルクのみ
+        const filtered = allRecords.filter(r => !isMemo(r) && allowedDateKeys.has(r.date));
 
         // 評価（統計）の計算
-        calculateStats(filtered);
+        calculateStats(filtered.filter(isMilk));
         renderWeeklyChart(); // ← この1行を追加
 
         if (filtered.length === 0) {
@@ -1240,16 +1420,21 @@ async function submitRecord() {
             return;
         }
 
+        const firstTimes = firstFoodTimes();
         filtered.forEach(item => {
             const div = document.createElement('div');
             div.className = 'history-item';
+            const amountHtml = Number(item.amount) > 0
+                ? `<span class="history-amount">${item.amount}ml</span>`
+                : `<span class="history-amount" style="color:#e67e22;">${foodTotalGrams(item)}g</span>`;
             div.innerHTML = `
                 <div class="history-info">
                     <span class="history-time">${item.time}</span>
-                    <span class="history-date">${item.date}${item.memo ? ' 💬' + item.memo : ''}</span>
+                    <span class="history-date">${item.date}${item.memo ? ' 💬' + escapeHtml(item.memo) : ''}</span>
+                    ${foodDetailHtml(item, firstTimes)}
                 </div>
                 <div style="display:flex; align-items:center;">
-                    <span class="history-amount">${item.amount}ml</span>
+                    ${amountHtml}
                     <div class="history-actions">
                         <button onclick="openEditModal('${item.id}')">✏️</button>
                     </div>
@@ -1453,28 +1638,45 @@ async function submitRecord() {
         const listContainer = document.getElementById('day-detail-list');
         const totalContainer = document.getElementById('day-detail-total');
 
-        if (d.records.length === 0) {
+        // その日の全記録（ミルク・離乳食の両方）を時系列順に
+        const dateKey = jstDateStr(d.dateObj);
+        const dayRecords = allRecords
+            .filter(r => !isMemo(r) && r.date === dateKey)
+            .sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp));
+
+        if (dayRecords.length === 0) {
             totalContainer.innerText = '';
             listContainer.innerHTML = '<div class="day-detail-empty">この日の記録はありません</div>';
             document.getElementById('day-detail-modal').style.display = 'flex';
             return;
         }
 
-        totalContainer.innerText = `合計 ${d.total}ml（${d.records.length}回）`;
+        const milkRecs = dayRecords.filter(isMilk);
+        const foodRecs = dayRecords.filter(hasFood);
+        let totalText = `🍼 合計 ${milkRecs.reduce((s, r) => s + Number(r.amount), 0)}ml（${milkRecs.length}回）`;
+        if (foodRecs.length) {
+            totalText += ` ／ 🍚 ${foodRecs.length}回・合計${foodRecs.reduce((s, r) => s + foodTotalGrams(r), 0)}g`;
+        }
+        totalContainer.innerText = totalText;
 
-        const sortedAsc = buildSortedRecordsAsc(); // ← 追加：間隔計算のため時系列順を用意
+        const sortedAsc = buildSortedRecordsAsc(); // 間隔計算のため時系列順を用意（ミルクのみ）
+        const firstTimes = firstFoodTimes();
 
         listContainer.innerHTML = '';
-        d.records.forEach(r => {
-            const intervalText = getIntervalTextFor(r, sortedAsc); // ← 追加
+        dayRecords.forEach(r => {
+            const intervalText = getIntervalTextFor(r, sortedAsc);
             const div = document.createElement('div');
             div.className = 'history-item';
+            const amountHtml = Number(r.amount) > 0
+                ? `<span class="history-amount">${r.amount}ml</span>`
+                : `<span class="history-amount" style="color:#e67e22;">${foodTotalGrams(r)}g</span>`;
             div.innerHTML = `
                 <div class="history-info">
                     <span class="history-time">${r.time}${intervalText ? ` <span style="font-size:0.75rem; font-weight:normal; color:#7f8c8d;">(前回から${intervalText})</span>` : ''}</span>
-                    <span class="history-date">${r.memo ? '💬' + r.memo : ''}</span>
+                    <span class="history-date">${r.memo ? '💬' + escapeHtml(r.memo) : ''}</span>
+                    ${foodDetailHtml(r, firstTimes)}
                 </div>
-                <span class="history-amount">${r.amount}ml</span>
+                ${amountHtml}
             `;
             listContainer.appendChild(div);
         });
@@ -1495,6 +1697,9 @@ async function submitRecord() {
         document.getElementById('edit-id').value = item.id;
         document.getElementById('edit-amount').value = item.amount;
         document.getElementById('edit-memo').value = item.memo || '';
+        editFoodItems = hasFood(item) ? item.items.map(it => ({ name: it.name, grams: it.grams })) : [];
+        renderFoodItems('edit');
+        renderFoodChips('edit');
         document.getElementById('delete-btn').style.display = 'block';
 
         const t = new Date(item.timestamp);
@@ -1509,6 +1714,9 @@ async function submitRecord() {
         document.getElementById('edit-id').value = '';
         document.getElementById('edit-amount').value = 100;
         document.getElementById('edit-memo').value = '';
+        editFoodItems = [];
+        renderFoodItems('edit');
+        renderFoodChips('edit');
         document.getElementById('delete-btn').style.display = 'none';
 
         const now = new Date();
@@ -1529,12 +1737,20 @@ async function submitRecord() {
         const memoVal = document.getElementById('edit-memo').value;
     
         if (!timeVal) return alert('日時を入力してください');
-    
+
+        const amount = parseInt(amountVal) || 0;
+        const items = editFoodItems.filter(it => Number(it.grams) > 0)
+            .map(it => ({ name: it.name, grams: Number(it.grams) }));
+        if (amount === 0 && items.length === 0) {
+            return alert('ミルク量か離乳食のどちらかを入れてください');
+        }
+
         const record = {
             id: id,
             timestamp: new Date(timeVal).toISOString(),
-            amount: parseInt(amountVal),
-            memo: memoVal
+            amount: amount,
+            memo: memoVal,
+            items: items
         };
     
         const saveBtn = document.getElementById('save-edit-btn'); // ← ここ
