@@ -8022,5 +8022,14 @@
     "timestamp": "2026-12-07T13:09:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxduhd5o_7ph132",
+    "date": "2026/12/08",
+    "time": "02:41",
+    "timestamp": "2026-12-07T17:41:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
