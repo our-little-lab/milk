@@ -8031,5 +8031,14 @@
     "timestamp": "2026-12-07T17:41:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxdw4bhi_ymjgvj",
+    "date": "2026/12/08",
+    "time": "08:17",
+    "timestamp": "2026-12-07T23:17:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
