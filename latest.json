@@ -1,6 +1,15 @@
 [
   {
     "type": "milk",
+    "id": "mxfc1xjg_pp106c",
+    "date": "2026/12/09",
+    "time": "08:31",
+    "timestamp": "2026-12-08T23:31:00.000Z",
+    "amount": 220,
+    "memo": ""
+  },
+  {
+    "type": "milk",
     "id": "mxez5q7n_9fvvyy",
     "date": "2026/12/09",
     "time": "02:30",
@@ -99,14 +108,5 @@
         "grams": 15
       }
     ]
-  },
-  {
-    "type": "milk",
-    "id": "mxcp2uub_8ix6it",
-    "date": "2026/12/07",
-    "time": "07:30",
-    "timestamp": "2026-12-06T22:30:00.000Z",
-    "amount": 220,
-    "memo": ""
   }
 ]
