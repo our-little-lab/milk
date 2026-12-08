@@ -8040,5 +8040,24 @@
     "timestamp": "2026-12-07T23:17:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxe6swi9_55a2zy",
+    "date": "2026/12/08",
+    "time": "13:16",
+    "timestamp": "2026-12-08T04:16:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "にんじん",
+        "grams": 5
+      },
+      {
+        "name": "お米",
+        "grams": 20
+      }
+    ]
   }
 ]
