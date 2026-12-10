@@ -8141,5 +8141,14 @@
     "timestamp": "2026-12-09T20:02:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxgu4udb_u2gvy7",
+    "date": "2026/12/10",
+    "time": "09:44",
+    "timestamp": "2026-12-10T00:44:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
