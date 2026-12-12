@@ -6,7 +6,17 @@
     "time": "17:26",
     "timestamp": "2026-12-12T08:26:00.000Z",
     "amount": 200,
-    "memo": ""
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 20
+      },
+      {
+        "name": "さつま芋",
+        "grams": 5
+      }
+    ]
   },
   {
     "type": "milk",
