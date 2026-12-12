@@ -8279,5 +8279,14 @@
     "timestamp": "2026-12-12T13:02:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxkv8bd8_ecoxpu",
+    "date": "2026/12/13",
+    "time": "05:26",
+    "timestamp": "2026-12-12T20:26:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
