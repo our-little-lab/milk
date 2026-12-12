@@ -8270,5 +8270,14 @@
         "grams": 5
       }
     ]
+  },
+  {
+    "type": "milk",
+    "id": "mxkv73ur_p4lo1m",
+    "date": "2026/12/13",
+    "time": "05:25",
+    "timestamp": "2026-12-12T20:25:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
