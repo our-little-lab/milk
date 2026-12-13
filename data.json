@@ -8329,5 +8329,14 @@
     "timestamp": "2026-12-13T12:57:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxmddgtx_ivlwzg",
+    "date": "2026/12/14",
+    "time": "06:28",
+    "timestamp": "2026-12-13T21:28:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
