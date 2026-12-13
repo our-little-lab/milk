@@ -1,6 +1,29 @@
 [
   {
     "type": "milk",
+    "id": "mxla31yx_6xraoc",
+    "date": "2026/12/13",
+    "time": "12:22",
+    "timestamp": "2026-12-13T03:22:00.000Z",
+    "amount": 220,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 25
+      },
+      {
+        "name": "にんじん",
+        "grams": 5
+      },
+      {
+        "name": "ほうれん草",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "type": "milk",
     "id": "mxkv8bd8_ecoxpu",
     "date": "2026/12/13",
     "time": "05:26",
@@ -99,14 +122,5 @@
         "grams": 20
       }
     ]
-  },
-  {
-    "type": "milk",
-    "id": "mxigspxd_zzul2a",
-    "date": "2026/12/11",
-    "time": "08:10",
-    "timestamp": "2026-12-10T23:10:00.000Z",
-    "amount": 220,
-    "memo": ""
   }
 ]
