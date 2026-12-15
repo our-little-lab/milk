@@ -8425,5 +8425,14 @@
     "timestamp": "2026-12-15T09:00:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxops9yc_1ryox8",
+    "date": "2026/12/15",
+    "time": "22:05",
+    "timestamp": "2026-12-15T13:05:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
