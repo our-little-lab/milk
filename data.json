@@ -8493,5 +8493,32 @@
     "timestamp": "2026-12-16T22:49:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxqypauu_xbv40l",
+    "date": "2026/12/17",
+    "time": "11:50",
+    "timestamp": "2026-12-17T02:50:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "さつま芋",
+        "grams": 5
+      },
+      {
+        "name": "豆腐",
+        "grams": 10
+      },
+      {
+        "name": "小松菜",
+        "grams": 5
+      }
+    ]
   }
 ]
