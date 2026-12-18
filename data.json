@@ -8570,9 +8570,9 @@
     "type": "milk",
     "id": "mxsuk2j0_3eoywh",
     "date": "2026/12/18",
-    "time": "19:30",
-    "timestamp": "2026-12-18T10:30:00.000Z",
-    "amount": 0,
+    "time": "19:40",
+    "timestamp": "2026-12-18T10:40:00.000Z",
+    "amount": 200,
     "memo": "",
     "items": [
       {
