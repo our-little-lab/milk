@@ -8565,5 +8565,32 @@
     "timestamp": "2026-12-18T07:10:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxsuk2j0_3eoywh",
+    "date": "2026/12/18",
+    "time": "19:30",
+    "timestamp": "2026-12-18T10:30:00.000Z",
+    "amount": 0,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "かぼちゃ",
+        "grams": 5
+      },
+      {
+        "name": "小松菜",
+        "grams": 5
+      },
+      {
+        "name": "白身魚",
+        "grams": 5
+      }
+    ]
   }
 ]
