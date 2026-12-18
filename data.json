@@ -8556,5 +8556,14 @@
     "timestamp": "2026-12-18T03:06:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxso1ii4_wsmav2",
+    "date": "2026/12/18",
+    "time": "16:10",
+    "timestamp": "2026-12-18T07:10:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
