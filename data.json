@@ -8646,5 +8646,14 @@
         "grams": 5
       }
     ]
+  },
+  {
+    "type": "milk",
+    "id": "mxupceyg_99d57l",
+    "date": "2026/12/19",
+    "time": "21:28",
+    "timestamp": "2026-12-19T12:28:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
