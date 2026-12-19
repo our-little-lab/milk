@@ -8610,5 +8610,14 @@
     "timestamp": "2026-12-18T22:15:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxtw3bru_sm45nk",
+    "date": "2026/12/19",
+    "time": "12:14",
+    "timestamp": "2026-12-19T03:14:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
