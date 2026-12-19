@@ -8619,5 +8619,32 @@
     "timestamp": "2026-12-19T03:14:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxu5ola1_q2i4t3",
+    "date": "2026/12/19",
+    "time": "17:06",
+    "timestamp": "2026-12-19T08:06:00.000Z",
+    "amount": 220,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "さつま芋",
+        "grams": 5
+      },
+      {
+        "name": "にんじん",
+        "grams": 5
+      },
+      {
+        "name": "白身魚",
+        "grams": 5
+      }
+    ]
   }
 ]
