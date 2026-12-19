@@ -8655,5 +8655,14 @@
     "timestamp": "2026-12-19T12:28:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxuq4klc_rs0ixx",
+    "date": "2026/12/20",
+    "time": "03:01",
+    "timestamp": "2026-12-19T18:01:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
