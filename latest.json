@@ -1,6 +1,15 @@
 [
   {
     "type": "milk",
+    "id": "mxvw1dfr_683rv9",
+    "date": "2026/12/20",
+    "time": "22:34",
+    "timestamp": "2026-12-20T13:34:00.000Z",
+    "amount": 240,
+    "memo": ""
+  },
+  {
+    "type": "milk",
     "id": "mxvo4w1r_k3v3ky",
     "date": "2026/12/20",
     "time": "18:53",
@@ -115,32 +124,5 @@
     "timestamp": "2026-12-18T14:50:00.000Z",
     "amount": 240,
     "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "mxsuk2j0_3eoywh",
-    "date": "2026/12/18",
-    "time": "19:40",
-    "timestamp": "2026-12-18T10:40:00.000Z",
-    "amount": 200,
-    "memo": "",
-    "items": [
-      {
-        "name": "お米",
-        "grams": 30
-      },
-      {
-        "name": "かぼちゃ",
-        "grams": 5
-      },
-      {
-        "name": "小松菜",
-        "grams": 5
-      },
-      {
-        "name": "白身魚",
-        "grams": 5
-      }
-    ]
   }
 ]
