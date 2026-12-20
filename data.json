@@ -8673,5 +8673,14 @@
     "timestamp": "2026-12-20T00:16:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxveyta3_y8s3ib",
+    "date": "2026/12/20",
+    "time": "13:34",
+    "timestamp": "2026-12-20T04:34:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
