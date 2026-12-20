@@ -8664,5 +8664,14 @@
     "timestamp": "2026-12-19T18:01:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxv3j04k_etqt46",
+    "date": "2026/12/20",
+    "time": "09:16",
+    "timestamp": "2026-12-20T00:16:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
