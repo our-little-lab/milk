@@ -8763,5 +8763,14 @@
     "timestamp": "2026-12-21T07:35:05.270Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxxbv30k_ho80jw",
+    "date": "2026/12/21",
+    "time": "21:53",
+    "timestamp": "2026-12-21T12:53:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
