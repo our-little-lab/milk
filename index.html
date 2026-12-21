@@ -1341,6 +1341,7 @@ document.addEventListener('visibilitychange', () => {
         try {
             const data = await fetchRecordsFromGitHub();
             allRecords = data;
+            updateBabyAge(); // 離乳食の日数は記録データが要るため、取得後に表示し直す
             const milkRecords = data.filter(isMilk); // ← 追加
             if (milkRecords.length > 0) {
                 lastRecordTime = milkRecords[0].timestamp;
@@ -2172,7 +2173,18 @@ function updateBabyAge() {
     const anchor = addMonthsClamped(birth, months); // 誕生日からmonthsヶ月後の日付
     const extraDays = Math.round((today - anchor) / 86400000);
 
-    el.innerText = `👶 生後 ${diffDays}日目（${months}ヶ月${extraDays}日）`;
+    let text = `👶 生後 ${diffDays}日目（${months}ヶ月${extraDays}日）`;
+
+    // 離乳食をはじめて何日目か（最初の離乳食記録の日を1日目とする）
+    const firstFood = allRecords.filter(hasFood)
+        .reduce((min, r) => (!min || r.timestamp < min.timestamp) ? r : min, null);
+    if (firstFood) {
+        const start = new Date(firstFood.date.replaceAll('/', '-') + 'T00:00:00');
+        const foodDays = Math.floor((today - start) / 86400000) + 1;
+        if (foodDays >= 1) text += `／🍚 離乳食${foodDays}日目`;
+    }
+
+    el.innerText = text;
 }
 
 // 日付にnヶ月を足す。31日生まれで翌月が30日までなどの場合は、その月の末日に丸める
