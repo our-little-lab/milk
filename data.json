@@ -8821,5 +8821,14 @@
     "timestamp": "2026-12-22T08:25:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxyq102a_ik6kni",
+    "date": "2026/12/22",
+    "time": "21:15",
+    "timestamp": "2026-12-22T12:15:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
