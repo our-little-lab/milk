@@ -8839,5 +8839,32 @@
     "timestamp": "2026-12-22T20:40:01.434Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mxzjwk8r_0qjhj1",
+    "date": "2026/12/23",
+    "time": "11:58",
+    "timestamp": "2026-12-23T02:58:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "豆腐",
+        "grams": 10
+      },
+      {
+        "name": "とうもろこし",
+        "grams": 10
+      },
+      {
+        "name": "キャベツ",
+        "grams": 5
+      }
+    ]
   }
 ]
