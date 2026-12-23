@@ -8875,5 +8875,14 @@
     "timestamp": "2026-12-23T07:59:46.483Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my03ypt0_x8kwi5",
+    "date": "2026/12/23",
+    "time": "21:27",
+    "timestamp": "2026-12-23T12:27:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
