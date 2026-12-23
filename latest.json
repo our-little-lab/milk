@@ -1,6 +1,42 @@
 [
   {
     "type": "milk",
+    "id": "mxzjwk8r_0qjhj1",
+    "date": "2026/12/23",
+    "time": "11:58",
+    "timestamp": "2026-12-23T02:58:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "豆腐",
+        "grams": 10
+      },
+      {
+        "name": "とうもろこし",
+        "grams": 10
+      },
+      {
+        "name": "キャベツ",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "type": "milk",
+    "id": "2026-12-22T20:40:01.434Z",
+    "date": "2026/12/23",
+    "time": "05:40",
+    "timestamp": "2026-12-22T20:40:01.434Z",
+    "amount": 240,
+    "memo": ""
+  },
+  {
+    "type": "milk",
     "id": "mxyq102a_ik6kni",
     "date": "2026/12/22",
     "time": "21:15",
@@ -110,41 +146,5 @@
     "timestamp": "2026-12-20T22:42:00.000Z",
     "amount": 240,
     "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "mxvw1dfr_683rv9",
-    "date": "2026/12/20",
-    "time": "22:34",
-    "timestamp": "2026-12-20T13:34:00.000Z",
-    "amount": 240,
-    "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "mxvo4w1r_k3v3ky",
-    "date": "2026/12/20",
-    "time": "18:53",
-    "timestamp": "2026-12-20T09:53:00.000Z",
-    "amount": 200,
-    "memo": "",
-    "items": [
-      {
-        "name": "お米",
-        "grams": 30
-      },
-      {
-        "name": "豆腐",
-        "grams": 10
-      },
-      {
-        "name": "かぼちゃ",
-        "grams": 5
-      },
-      {
-        "name": "にんじん",
-        "grams": 5
-      }
-    ]
   }
 ]
