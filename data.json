@@ -8884,5 +8884,14 @@
     "timestamp": "2026-12-23T12:27:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my0khrpo_glkg1r",
+    "date": "2026/12/24",
+    "time": "04:30",
+    "timestamp": "2026-12-23T19:30:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
