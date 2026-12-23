@@ -1,6 +1,24 @@
 [
   {
     "type": "milk",
+    "id": "my03ypt0_x8kwi5",
+    "date": "2026/12/23",
+    "time": "21:27",
+    "timestamp": "2026-12-23T12:27:00.000Z",
+    "amount": 240,
+    "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "2026-12-23T07:59:46.483Z",
+    "date": "2026/12/23",
+    "time": "16:59",
+    "timestamp": "2026-12-23T07:59:46.483Z",
+    "amount": 220,
+    "memo": ""
+  },
+  {
+    "type": "milk",
     "id": "mxzjwk8r_0qjhj1",
     "date": "2026/12/23",
     "time": "11:58",
@@ -109,42 +127,6 @@
     "time": "16:35",
     "timestamp": "2026-12-21T07:35:05.270Z",
     "amount": 220,
-    "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "mxwpnrxq_rqsykp",
-    "date": "2026/12/21",
-    "time": "12:03",
-    "timestamp": "2026-12-21T03:03:00.000Z",
-    "amount": 200,
-    "memo": "",
-    "items": [
-      {
-        "name": "お米",
-        "grams": 30
-      },
-      {
-        "name": "ほうれん草",
-        "grams": 10
-      },
-      {
-        "name": "豆腐",
-        "grams": 10
-      },
-      {
-        "name": "とまと",
-        "grams": 5
-      }
-    ]
-  },
-  {
-    "type": "milk",
-    "id": "mxwg955d_xzd620",
-    "date": "2026/12/21",
-    "time": "07:42",
-    "timestamp": "2026-12-20T22:42:00.000Z",
-    "amount": 240,
     "memo": ""
   }
 ]
