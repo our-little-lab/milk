@@ -8902,5 +8902,36 @@
     "timestamp": "2026-12-23T23:32:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my10cmvd_gd6jf7",
+    "date": "2026/12/24",
+    "time": "12:34",
+    "timestamp": "2026-12-24T03:34:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "キャベツ",
+        "grams": 10
+      },
+      {
+        "name": "とまと",
+        "grams": 5
+      },
+      {
+        "name": "ブロッコリー",
+        "grams": 5
+      },
+      {
+        "name": "白身魚",
+        "grams": 5
+      }
+    ]
   }
 ]
