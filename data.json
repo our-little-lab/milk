@@ -8942,5 +8942,12 @@
     "timestamp": "2026-12-24T08:40:00.000Z",
     "amount": 220,
     "memo": ""
+  },
+  {
+    "type": "memo",
+    "id": "memo_1798105574933_6x9oxj",
+    "date": "2026/12/24",
+    "content": "寝返りできるようになった",
+    "transcribed": false
   }
 ]
