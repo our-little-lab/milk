@@ -8958,5 +8958,14 @@
     "timestamp": "2026-12-24T12:57:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my25ljbr_8je4qd",
+    "date": "2026/12/25",
+    "time": "07:49",
+    "timestamp": "2026-12-24T22:49:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
