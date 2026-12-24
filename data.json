@@ -8949,5 +8949,14 @@
     "date": "2026/12/24",
     "content": "寝返りできるようになった",
     "transcribed": false
+  },
+  {
+    "type": "milk",
+    "id": "my1khata_ongch8",
+    "date": "2026/12/24",
+    "time": "21:57",
+    "timestamp": "2026-12-24T12:57:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
