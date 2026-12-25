@@ -9007,5 +9007,14 @@
     "timestamp": "2026-12-25T08:38:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my30rlr6_trd5bh",
+    "date": "2026/12/25",
+    "time": "22:21",
+    "timestamp": "2026-12-25T13:21:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
