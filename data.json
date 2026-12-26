@@ -9070,5 +9070,14 @@
     "timestamp": "2026-12-26T13:00:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my4u1hyb_lrhxlo",
+    "date": "2026/12/27",
+    "time": "04:48",
+    "timestamp": "2026-12-26T19:48:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
