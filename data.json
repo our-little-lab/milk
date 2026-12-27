@@ -9115,5 +9115,14 @@
     "timestamp": "2026-12-27T04:42:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my5lpgyx_9x31cc",
+    "date": "2026/12/27",
+    "time": "17:43",
+    "timestamp": "2026-12-27T08:43:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
