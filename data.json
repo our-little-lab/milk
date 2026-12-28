@@ -9142,5 +9142,36 @@
     "timestamp": "2026-12-27T22:38:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "my6snk8l_y7534w",
+    "date": "2026/12/28",
+    "time": "11:45",
+    "timestamp": "2026-12-28T02:45:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "豆腐",
+        "grams": 5
+      },
+      {
+        "name": "にんじん",
+        "grams": 10
+      },
+      {
+        "name": "小松菜",
+        "grams": 10
+      },
+      {
+        "name": "じゃがいも",
+        "grams": 5
+      }
+    ]
   }
 ]
