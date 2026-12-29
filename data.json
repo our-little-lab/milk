@@ -9236,5 +9236,12 @@
     "timestamp": "2026-12-29T08:14:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "memo",
+    "id": "memo_1798547733430_l7z8ph",
+    "date": "2026/12/29",
+    "content": "つかまり立ちできるようになった",
+    "transcribed": false
   }
 ]
