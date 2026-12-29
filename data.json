@@ -9243,5 +9243,14 @@
     "date": "2026/12/29",
     "content": "つかまり立ちできるようになった",
     "transcribed": false
+  },
+  {
+    "type": "milk",
+    "id": "my8q5iv1_zcgg4r",
+    "date": "2026/12/29",
+    "time": "21:58",
+    "timestamp": "2026-12-29T12:58:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
