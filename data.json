@@ -9310,5 +9310,14 @@
     "timestamp": "2026-12-30T13:44:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "myatai67_9n58bh",
+    "date": "2026/12/31",
+    "time": "09:03",
+    "timestamp": "2026-12-31T00:03:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
