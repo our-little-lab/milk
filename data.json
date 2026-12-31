@@ -9364,5 +9364,14 @@
     "timestamp": "2026-12-31T13:10:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mybsud9e_2od88y",
+    "date": "2027/01/01",
+    "time": "01:49",
+    "timestamp": "2026-12-31T16:49:00.000Z",
+    "amount": 220,
+    "memo": ""
   }
 ]
