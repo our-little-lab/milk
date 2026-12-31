@@ -9346,5 +9346,14 @@
         "grams": 5
       }
     ]
+  },
+  {
+    "type": "milk",
+    "id": "mybj0zka_knxise",
+    "date": "2026/12/31",
+    "time": "18:31",
+    "timestamp": "2026-12-31T09:31:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
