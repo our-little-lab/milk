@@ -9319,5 +9319,32 @@
     "timestamp": "2026-12-31T00:03:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "myb1firf_9cpu8v",
+    "date": "2026/12/31",
+    "time": "13:02",
+    "timestamp": "2026-12-31T04:02:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "にんじん",
+        "grams": 10
+      },
+      {
+        "name": "じゃがいも",
+        "grams": 10
+      },
+      {
+        "name": "しらす",
+        "grams": 5
+      }
+    ]
   }
 ]
