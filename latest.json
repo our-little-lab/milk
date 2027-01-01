@@ -1,6 +1,15 @@
 [
   {
     "type": "milk",
+    "id": "mydmxmox_4x3w99",
+    "date": "2027/01/02",
+    "time": "08:39",
+    "timestamp": "2027-01-01T23:39:00.000Z",
+    "amount": 240,
+    "memo": ""
+  },
+  {
+    "type": "milk",
     "id": "mydbfymv_sxueal",
     "date": "2027/01/02",
     "time": "03:18",
@@ -117,15 +126,6 @@
     "date": "2026/12/31",
     "time": "09:03",
     "timestamp": "2026-12-31T00:03:00.000Z",
-    "amount": 240,
-    "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "mya6s993_zzj2t2",
-    "date": "2026/12/30",
-    "time": "22:44",
-    "timestamp": "2026-12-30T13:44:00.000Z",
     "amount": 240,
     "memo": ""
   }
