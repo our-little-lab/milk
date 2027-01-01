@@ -9382,5 +9382,36 @@
     "timestamp": "2027-01-01T00:39:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "myci2vgc_izy2a0",
+    "date": "2027/01/01",
+    "time": "13:36",
+    "timestamp": "2027-01-01T04:36:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "かぼちゃ",
+        "grams": 10
+      },
+      {
+        "name": "キャベツ",
+        "grams": 5
+      },
+      {
+        "name": "しらす",
+        "grams": 5
+      },
+      {
+        "name": "小松菜",
+        "grams": 5
+      }
+    ]
   }
 ]
