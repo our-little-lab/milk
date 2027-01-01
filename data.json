@@ -9422,5 +9422,14 @@
     "timestamp": "2027-01-01T10:42:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mydbfymv_sxueal",
+    "date": "2027/01/02",
+    "time": "03:18",
+    "timestamp": "2027-01-01T18:18:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
