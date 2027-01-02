@@ -1,6 +1,37 @@
 [
   {
     "type": "milk",
+    "id": "myea8ggp_gf6wbf",
+    "date": "2027/01/02",
+    "time": "19:32",
+    "timestamp": "2027-01-02T10:32:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "にんじん",
+        "grams": 10
+      },
+      {
+        "name": "ブロッコリー",
+        "grams": 5
+      },
+      {
+        "name": "しらす",
+        "grams": 5
+      },
+      {
+        "name": "レタス",
+        "grams": 5
+      }
+    ]
+  },
+  {
+    "type": "milk",
     "id": "mydxnd9m_nlob9z",
     "date": "2027/01/02",
     "time": "12:46",
@@ -101,32 +132,5 @@
     "timestamp": "2026-12-31T09:31:00.000Z",
     "amount": 240,
     "memo": ""
-  },
-  {
-    "type": "milk",
-    "id": "myb1firf_9cpu8v",
-    "date": "2026/12/31",
-    "time": "13:02",
-    "timestamp": "2026-12-31T04:02:00.000Z",
-    "amount": 200,
-    "memo": "",
-    "items": [
-      {
-        "name": "お米",
-        "grams": 30
-      },
-      {
-        "name": "にんじん",
-        "grams": 10
-      },
-      {
-        "name": "じゃがいも",
-        "grams": 10
-      },
-      {
-        "name": "しらす",
-        "grams": 5
-      }
-    ]
   }
 ]
