@@ -9449,5 +9449,36 @@
     "timestamp": "2027-01-02T03:46:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "myea8ggp_gf6wbf",
+    "date": "2027/01/02",
+    "time": "19:32",
+    "timestamp": "2027-01-02T10:32:00.000Z",
+    "amount": 200,
+    "memo": "",
+    "items": [
+      {
+        "name": "お米",
+        "grams": 30
+      },
+      {
+        "name": "にんじん",
+        "grams": 10
+      },
+      {
+        "name": "ブロッコリー",
+        "grams": 5
+      },
+      {
+        "name": "しらす",
+        "grams": 5
+      },
+      {
+        "name": "レタス",
+        "grams": 5
+      }
+    ]
   }
 ]
