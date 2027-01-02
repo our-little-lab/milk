@@ -9440,5 +9440,14 @@
     "timestamp": "2027-01-01T23:39:00.000Z",
     "amount": 240,
     "memo": ""
+  },
+  {
+    "type": "milk",
+    "id": "mydxnd9m_nlob9z",
+    "date": "2027/01/02",
+    "time": "12:46",
+    "timestamp": "2027-01-02T03:46:00.000Z",
+    "amount": 240,
+    "memo": ""
   }
 ]
